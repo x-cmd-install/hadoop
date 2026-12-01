@@ -14,12 +14,12 @@ x install hadoop
 
 ## Code insight
 
-Total: **4,648,548** lines of code across **14008** files in the top 5 languages.
+Total: **4,654,920** lines of code across **14042** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Xml | 2,203,799 | 27,562 | 32,825 | 554 |
-| Java | 2,013,710 | 654,510 | 339,904 | 12673 |
+| Xml | 2,203,798 | 27,562 | 32,825 | 554 |
+| Java | 2,020,083 | 656,052 | 340,558 | 12707 |
 | Json | 166,386 | 0 | 8 | 109 |
 | JavaScript | 50,617 | 12,272 | 6,083 | 525 |
 | C | 44,774 | 9,122 | 7,063 | 147 |
@@ -42,22 +42,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,726 · **Forks**: 9,254 · **Open issues**: 0 · **Contributors**: 695
+- **Stars**: 15,726 · **Forks**: 9,253 · **Open issues**: 0 · **Contributors**: 697
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5073 · **Open PRs**: 330 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28481
+- **Releases**: 0 · **Merged PRs**: 5084 · **Open PRs**: 333 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28492
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 49 | 75 | 0 | 0 | 136 |
-| last60d | 2026-10-01 | 0 | 117 | 129 | 0 | 0 | 279 |
-| 90d | 2026-09-01 | 0 | 140 | 163 | 0 | 0 | 354 |
-| last180d | 2026-06-03 | 0 | 224 | 226 | 0 | 0 | 496 |
-| 360d | 2025-12-05 | 0 | 425 | 320 | 0 | 0 | 858 |
-| last720d | 2024-12-10 | 0 | 986 | 327 | 0 | 0 | 991 |
+| 30d | 2026-11-01 | 0 | 54 | 83 | 0 | 0 | 158 |
+| last60d | 2026-10-02 | 0 | 122 | 133 | 0 | 0 | 301 |
+| 90d | 2026-09-02 | 0 | 148 | 169 | 0 | 0 | 376 |
+| last180d | 2026-06-04 | 0 | 232 | 231 | 0 | 0 | 518 |
+| 360d | 2025-12-06 | 0 | 436 | 323 | 0 | 0 | 880 |
+| last720d | 2024-12-11 | 0 | 997 | 330 | 0 | 0 | 1001 |
+
+## Distribution status
+
+Reported by **39** distros on [repology.org](https://repology.org/project/hadoop). **3** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.5.0` | ✅ latest |
+| Nix unstable | `3.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +77,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:37:57Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:50:45Z._
