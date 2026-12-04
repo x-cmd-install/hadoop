@@ -2,28 +2,28 @@ about:
   description: "Apache Hadoop"
   license: Apache-2.0
   homepage: https://hadoop.apache.org/
-  head: c42b04f
+  head: 05f08c4
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:46:46Z
+  collectedAt: 2026-12-04T02:22:34Z
 timeline:
   created: 2014-08-28
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 15725
+  star: 15728
   watcher: 948
-  fork: 9251
+  fork: 9252
   release: 0
   contributor: 697
-  pullRequest: 9076
+  pullRequest: 9091
   issue: 0
 language:
-  Java: 110167309
+  Java: 110203832
   C++: 3200393
   TypeScript: 2212790
   C: 2017608
@@ -42,66 +42,66 @@ language:
   TLA: 14997
   PowerShell: 4073
   Dockerfile: 2458
-totalBytes: 120428999
+totalBytes: 120465522
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 58
-    openPR: 81
+    mergedPR: 57
+    openPR: 88
     closedIssue: 0
     openIssue: 0
-    commit: 171
+    commit: 179
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 124
-    openPR: 129
+    openPR: 139
     closedIssue: 0
     openIssue: 0
-    commit: 314
+    commit: 322
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
-    mergedPR: 154
-    openPR: 167
+    mergedPR: 155
+    openPR: 171
     closedIssue: 0
     openIssue: 0
-    commit: 389
+    commit: 397
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
-    mergedPR: 237
-    openPR: 230
+    mergedPR: 240
+    openPR: 239
     closedIssue: 0
     openIssue: 0
-    commit: 531
+    commit: 539
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
-    mergedPR: 443
-    openPR: 322
+    mergedPR: 445
+    openPR: 330
     closedIssue: 0
     openIssue: 0
-    commit: 893
+    commit: 901
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
-    mergedPR: 1003
-    openPR: 329
+    mergedPR: 1006
+    openPR: 338
     closedIssue: 0
     openIssue: 0
-    commit: 1007
+    commit: 1010
 total:
   release: 0
-  mergedPR: 5091
-  openPR: 332
+  mergedPR: 5094
+  openPR: 341
   closedIssue: 0
   openIssue: 0
-  commit: 28498
+  commit: 28501
 ---
 path: /home/runner/.x-repo/github.com/apache/hadoop
-collectedAt: 2026-12-02T22:48:53Z
+collectedAt: 2026-12-04T02:24:21Z
 loc:
   Xml:
     code: 2203908
@@ -109,10 +109,10 @@ loc:
     blanks: 32825
     files: 554
   Java:
-    code: 2020676
-    comments: 656115
-    blanks: 340635
-    files: 12708
+    code: 2021298
+    comments: 656141
+    blanks: 340713
+    files: 12709
   Json:
     code: 166386
     comments: 0
@@ -154,7 +154,7 @@ loc:
     blanks: 603
     files: 54
   Protobuf:
-    code: 10059
+    code: 10060
     comments: 887
     blanks: 1745
     files: 81
@@ -289,10 +289,10 @@ loc:
     blanks: 978
     files: 149
 total:
-  code: 4672820
-  comments: 872250
-  blanks: 453276
-  files: 16142
+  code: 4673443
+  comments: 872276
+  blanks: 453354
+  files: 16143
 ---
 date: "2026-11-30"
 repo:
