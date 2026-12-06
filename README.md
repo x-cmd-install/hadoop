@@ -14,12 +14,12 @@ x install hadoop
 
 ## Code insight
 
-Total: **4,656,550** lines of code across **14045** files in the top 5 languages.
+Total: **4,656,802** lines of code across **14045** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Xml | 2,203,886 | 27,563 | 32,825 | 554 |
-| Java | 2,021,623 | 656,197 | 340,746 | 12710 |
+| Java | 2,021,875 | 656,269 | 340,766 | 12710 |
 | Json | 166,386 | 0 | 8 | 109 |
 | JavaScript | 50,617 | 12,272 | 6,083 | 525 |
 | C | 44,774 | 9,122 | 7,063 | 147 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5102 · **Open PRs**: 331 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28509
+- **Releases**: 0 · **Merged PRs**: 5109 · **Open PRs**: 336 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28516
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 58 | 60 | 0 | 0 | 198 |
-| last60d | 2026-10-06 | 0 | 131 | 126 | 0 | 0 | 341 |
-| 90d | 2026-09-06 | 0 | 163 | 161 | 0 | 0 | 416 |
-| last180d | 2026-06-08 | 0 | 247 | 229 | 0 | 0 | 558 |
-| 360d | 2025-12-10 | 0 | 453 | 319 | 0 | 0 | 920 |
-| last720d | 2024-12-15 | 0 | 1014 | 328 | 0 | 0 | 1018 |
+| 30d | 2026-11-06 | 0 | 57 | 68 | 0 | 0 | 184 |
+| last60d | 2026-10-07 | 0 | 133 | 130 | 0 | 0 | 321 |
+| 90d | 2026-09-07 | 0 | 168 | 164 | 0 | 0 | 429 |
+| last180d | 2026-06-09 | 0 | 252 | 233 | 0 | 0 | 573 |
+| 360d | 2025-12-11 | 0 | 460 | 324 | 0 | 0 | 935 |
+| last720d | 2024-12-16 | 0 | 1018 | 333 | 0 | 0 | 1025 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:47:50Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:31:45Z._
