@@ -14,12 +14,12 @@ x install hadoop
 
 ## Code insight
 
-Total: **4,657,456** lines of code across **14048** files in the top 5 languages.
+Total: **4,657,674** lines of code across **14049** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Xml | 2,203,897 | 27,563 | 32,827 | 554 |
-| Java | 2,022,476 | 656,341 | 340,799 | 12713 |
+| Java | 2,022,694 | 656,365 | 340,836 | 12714 |
 | Json | 166,386 | 0 | 8 | 109 |
 | JavaScript | 50,617 | 12,272 | 6,083 | 525 |
 | C | 44,774 | 9,122 | 7,063 | 147 |
@@ -46,27 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5124 · **Open PRs**: 340 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28531
+- **Releases**: 0 · **Merged PRs**: 5126 · **Open PRs**: 347 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28533
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 59 | 77 | 0 | 0 | 217 |
-| last60d | 2026-10-12 | 0 | 136 | 132 | 0 | 0 | 354 |
-| 90d | 2026-09-12 | 0 | 179 | 162 | 0 | 0 | 462 |
-| last180d | 2026-06-14 | 0 | 265 | 234 | 0 | 0 | 606 |
-| 360d | 2025-12-16 | 0 | 471 | 327 | 0 | 0 | 968 |
-| last720d | 2024-12-21 | 0 | 1027 | 337 | 0 | 0 | 1034 |
-
-## Distribution status
-
-Reported by **43** distros on [repology.org](https://repology.org/project/hadoop). **3** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.5.0` | ✅ latest |
-| Nix unstable | `2.10.2` | 🪦 legacy |
+| 30d | 2026-11-12 | 0 | 57 | 83 | 0 | 0 | 222 |
+| last60d | 2026-10-13 | 0 | 137 | 139 | 0 | 0 | 359 |
+| 90d | 2026-09-13 | 0 | 180 | 168 | 0 | 0 | 467 |
+| last180d | 2026-06-15 | 0 | 266 | 240 | 0 | 0 | 611 |
+| 360d | 2025-12-17 | 0 | 473 | 334 | 0 | 0 | 973 |
+| last720d | 2024-12-22 | 0 | 1026 | 344 | 0 | 0 | 1035 |
 
 ## Improve this data
 
@@ -77,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:04:26Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:06:46Z._
