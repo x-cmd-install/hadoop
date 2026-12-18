@@ -14,12 +14,12 @@ x install hadoop
 
 ## Code insight
 
-Total: **4,658,295** lines of code across **14053** files in the top 5 languages.
+Total: **4,658,363** lines of code across **14053** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Xml | 2,203,859 | 27,566 | 32,821 | 554 |
-| Java | 2,023,366 | 656,558 | 340,896 | 12718 |
+| Java | 2,023,434 | 656,582 | 340,903 | 12718 |
 | Json | 166,386 | 0 | 8 | 109 |
 | JavaScript | 50,617 | 12,272 | 6,083 | 525 |
 | C | 44,774 | 9,122 | 7,063 | 147 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,737 · **Forks**: 9,252 · **Open issues**: 0 · **Contributors**: 701
+- **Stars**: 15,740 · **Forks**: 9,251 · **Open issues**: 0 · **Contributors**: 701
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5163 · **Open PRs**: 339 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28564
+- **Releases**: 0 · **Merged PRs**: 5164 · **Open PRs**: 345 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28565
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 76 | 75 | 0 | 0 | 254 |
-| last60d | 2026-10-18 | 0 | 163 | 124 | 0 | 0 | 398 |
-| 90d | 2026-09-18 | 0 | 213 | 157 | 0 | 0 | 516 |
-| last180d | 2026-06-20 | 0 | 302 | 228 | 0 | 0 | 668 |
-| 360d | 2025-12-22 | 0 | 509 | 326 | 0 | 0 | 1038 |
-| last720d | 2024-12-27 | 0 | 1058 | 336 | 0 | 0 | 1062 |
+| 30d | 2026-11-18 | 0 | 73 | 81 | 0 | 0 | 256 |
+| last60d | 2026-10-19 | 0 | 160 | 130 | 0 | 0 | 400 |
+| 90d | 2026-09-19 | 0 | 214 | 163 | 0 | 0 | 518 |
+| last180d | 2026-06-21 | 0 | 303 | 234 | 0 | 0 | 670 |
+| 360d | 2025-12-23 | 0 | 510 | 331 | 0 | 0 | 1040 |
+| last720d | 2024-12-28 | 0 | 1059 | 342 | 0 | 0 | 1063 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:51:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:29Z._
