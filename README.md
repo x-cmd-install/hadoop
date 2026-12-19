@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,740 · **Forks**: 9,251 · **Open issues**: 0 · **Contributors**: 701
+- **Stars**: 15,741 · **Forks**: 9,250 · **Open issues**: 0 · **Contributors**: 701
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5164 · **Open PRs**: 345 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28565
+- **Releases**: 0 · **Merged PRs**: 5164 · **Open PRs**: 346 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28565
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 73 | 81 | 0 | 0 | 256 |
-| last60d | 2026-10-19 | 0 | 160 | 130 | 0 | 0 | 400 |
-| 90d | 2026-09-19 | 0 | 214 | 163 | 0 | 0 | 518 |
-| last180d | 2026-06-21 | 0 | 303 | 234 | 0 | 0 | 670 |
-| 360d | 2025-12-23 | 0 | 510 | 331 | 0 | 0 | 1040 |
-| last720d | 2024-12-28 | 0 | 1059 | 342 | 0 | 0 | 1063 |
+| 30d | 2026-11-19 | 0 | 72 | 82 | 0 | 0 | 256 |
+| last60d | 2026-10-20 | 0 | 158 | 129 | 0 | 0 | 400 |
+| 90d | 2026-09-20 | 0 | 214 | 164 | 0 | 0 | 518 |
+| last180d | 2026-06-22 | 0 | 301 | 234 | 0 | 0 | 670 |
+| 360d | 2025-12-24 | 0 | 510 | 332 | 0 | 0 | 1040 |
+| last720d | 2024-12-29 | 0 | 1059 | 343 | 0 | 0 | 1063 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:29Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:11:30Z._
