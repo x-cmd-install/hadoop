@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-25T05:53:46Z
+  collectedAt: 2026-12-26T05:46:20Z
 timeline:
   created: 2014-08-28
   lastCommit: 2026-12-24
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 15745
   watcher: 949
-  fork: 9258
+  fork: 9256
   release: 0
   contributor: 702
-  pullRequest: 9208
+  pullRequest: 9211
   issue: 0
 language:
   Java: 110535116
@@ -45,63 +45,63 @@ language:
 totalBytes: 120798505
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
-    mergedPR: 82
+    mergedPR: 81
     openPR: 74
     closedIssue: 0
     openIssue: 0
     commit: 263
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
-    mergedPR: 166
-    openPR: 117
+    mergedPR: 160
+    openPR: 119
     closedIssue: 0
     openIssue: 0
     commit: 410
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 0
     mergedPR: 230
-    openPR: 155
+    openPR: 158
     closedIssue: 0
     openIssue: 0
     commit: 552
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 0
-    mergedPR: 316
-    openPR: 228
+    mergedPR: 314
+    openPR: 231
     closedIssue: 0
     openIssue: 0
     commit: 717
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 0
-    mergedPR: 531
-    openPR: 326
+    mergedPR: 527
+    openPR: 329
     closedIssue: 0
     openIssue: 0
     commit: 1085
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 0
     mergedPR: 1076
-    openPR: 337
+    openPR: 340
     closedIssue: 0
     openIssue: 0
     commit: 1083
 total:
   release: 0
   mergedPR: 5187
-  openPR: 340
+  openPR: 343
   closedIssue: 0
   openIssue: 0
   commit: 28588
 ---
 path: /home/runner/.x-repo/github.com/apache/hadoop
-collectedAt: 2026-12-25T05:55:31Z
+collectedAt: 2026-12-26T05:48:14Z
 loc:
   Xml:
     code: 2203806
