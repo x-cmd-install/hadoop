@@ -14,14 +14,14 @@ x install hadoop
 
 ## Code insight
 
-Total: **4,662,458** lines of code across **14063** files in the top 5 languages.
+Total: **4,662,594** lines of code across **14063** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Xml | 2,203,806 | 27,564 | 32,883 | 553 |
-| Java | 2,027,582 | 657,096 | 341,280 | 12729 |
+| Java | 2,027,713 | 657,140 | 341,299 | 12729 |
 | Json | 166,386 | 0 | 8 | 109 |
-| JavaScript | 50,617 | 12,272 | 6,083 | 525 |
+| JavaScript | 50,622 | 12,274 | 6,084 | 525 |
 | C | 44,774 | 9,122 | 7,063 | 147 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,745 · **Forks**: 9,256 · **Open issues**: 0 · **Contributors**: 702
+- **Stars**: 15,748 · **Forks**: 9,257 · **Open issues**: 0 · **Contributors**: 704
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5187 · **Open PRs**: 343 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28588
+- **Releases**: 0 · **Merged PRs**: 5190 · **Open PRs**: 341 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28591
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 81 | 74 | 0 | 0 | 263 |
-| last60d | 2026-10-27 | 0 | 160 | 119 | 0 | 0 | 410 |
-| 90d | 2026-09-27 | 0 | 230 | 158 | 0 | 0 | 552 |
-| last180d | 2026-06-29 | 0 | 314 | 231 | 0 | 0 | 717 |
-| 360d | 2025-12-31 | 0 | 527 | 329 | 0 | 0 | 1085 |
-| last720d | 2025-01-05 | 0 | 1076 | 340 | 0 | 0 | 1083 |
+| 30d | 2026-11-27 | 0 | 83 | 72 | 0 | 0 | 198 |
+| last60d | 2026-10-28 | 0 | 162 | 117 | 0 | 0 | 385 |
+| 90d | 2026-09-28 | 0 | 232 | 156 | 0 | 0 | 536 |
+| last180d | 2026-06-30 | 0 | 316 | 229 | 0 | 0 | 710 |
+| 360d | 2026-01-01 | 0 | 528 | 327 | 0 | 0 | 1082 |
+| last720d | 2025-01-06 | 0 | 1077 | 338 | 0 | 0 | 1086 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:48:38Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:40:34Z._
