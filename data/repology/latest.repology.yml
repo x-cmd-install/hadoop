@@ -1,15 +1,15 @@
-- repo: nix_unstable
-  srcname: hadoop2
+- repo: vaur
+  srcname: hadoop
+  binname: hadoop
   visiblename: hadoop
-  version: 2.10.2
-  origversion: null
-  status: legacy
-  summary: Framework for distributed processing of large data sets across clusters of computers
+  version: 3.5.0
+  origversion: 3.5.0-1
+  status: newest
+  summary: An open-source software for reliable, scalable, distributed computing
   maintainers:
-    - me@illustris.tech
+    - autoupdatebot@aur
   licenses:
-    - Apache-2.0
-  vulnerable: true
+    - Apache
 - repo: aur
   srcname: hadoop
   binname: hadoop
@@ -31,7 +31,7 @@
   status: outdated
   summary: An open-source software for reliable, scalable, distributed computing
   maintainers:
-    - max.bra@aur
+    - fallback-mnt-aur@repology
   licenses:
     - Apache
 - repo: homebrew
@@ -151,40 +151,18 @@
     - me@illustris.tech
   licenses:
     - Apache-2.0
-- repo: wikidata
-  srcname: Q29120
-  visiblename: Apache Hadoop
-  version: 3.5.0
-  origversion: null
-  status: newest
-  summary: distributed data processing framework
-  licenses:
-    - Apache License 2.0
-    - GNU General Public License
-- repo: nix_unstable
-  srcname: hadoop_3_3
-  visiblename: hadoop
-  version: 3.3.6
-  origversion: null
-  status: legacy
-  summary: Framework for distributed processing of large data sets across clusters of computers
+- repo: vaur
+  srcname: hadoop-bin
+  binname: hadoop-bin
+  visiblename: hadoop-bin
+  version: 3.4.3
+  origversion: 3.4.3-1
+  status: outdated
+  summary: An open-source software for reliable, scalable, distributed computing
   maintainers:
-    - me@illustris.tech
+    - fallback-mnt-vaur@repology
   licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: hadoop_3_3
-  visiblename: hadoop
-  version: 3.3.6
-  origversion: null
-  status: legacy
-  summary: Framework for distributed processing of large data sets across clusters of computers
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
+    - Apache
 - repo: chocolatey
   binname: hadoop
   visiblename: Hadoop
@@ -304,6 +282,18 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: nix_stable_25_05
+  srcname: hadoop_3_3
+  visiblename: hadoop
+  version: 3.3.6
+  origversion: null
+  status: legacy
+  summary: Framework for distributed processing of large data sets across clusters of computers
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: nix_stable_25_11
   srcname: hadoop2
   visiblename: hadoop
@@ -365,6 +355,30 @@
     - Apache-2.0
   vulnerable: true
 - repo: nix_stable_26_11
+  srcname: hadoop_3_3
+  visiblename: hadoop
+  version: 3.3.6
+  origversion: null
+  status: legacy
+  summary: Framework for distributed processing of large data sets across clusters of computers
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_unstable
+  srcname: hadoop2
+  visiblename: hadoop
+  version: 2.10.2
+  origversion: null
+  status: legacy
+  summary: Framework for distributed processing of large data sets across clusters of computers
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_unstable
   srcname: hadoop_3_3
   visiblename: hadoop
   version: 3.3.6
