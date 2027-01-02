@@ -42,31 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,753 · **Forks**: 9,260 · **Open issues**: 0 · **Contributors**: 704
+- **Stars**: 15,753 · **Forks**: 9,261 · **Open issues**: 0 · **Contributors**: 704
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 5198 · **Open PRs**: 347 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28599
+- **Releases**: 0 · **Merged PRs**: 5198 · **Open PRs**: 350 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 28599
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 67 | 69 | 0 | 0 | 214 |
-| last60d | 2026-11-02 | 0 | 152 | 117 | 0 | 0 | 401 |
-| 90d | 2026-10-03 | 0 | 228 | 152 | 0 | 0 | 552 |
-| last180d | 2026-07-05 | 0 | 321 | 232 | 0 | 0 | 726 |
-| 360d | 2026-01-06 | 0 | 532 | 332 | 0 | 0 | 1098 |
-| last720d | 2025-01-11 | 0 | 1077 | 344 | 0 | 0 | 1083 |
-
-## Distribution status
-
-Reported by **44** distros on [repology.org](https://repology.org/project/hadoop). **3** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.5.0` | ✅ latest |
-| Nix unstable | `3.4.2` | ⚠️ outdated |
+| 30d | 2026-12-03 | 0 | 61 | 67 | 0 | 0 | 214 |
+| last60d | 2026-11-03 | 0 | 149 | 119 | 0 | 0 | 401 |
+| 90d | 2026-10-04 | 0 | 227 | 155 | 0 | 0 | 552 |
+| last180d | 2026-07-06 | 0 | 319 | 235 | 0 | 0 | 726 |
+| 360d | 2026-01-07 | 0 | 530 | 335 | 0 | 0 | 1098 |
+| last720d | 2025-01-12 | 0 | 1077 | 347 | 0 | 0 | 1083 |
 
 ## Improve this data
 
@@ -77,4 +68,4 @@ Install metadata for hadoop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:48:24Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:04:20Z._
